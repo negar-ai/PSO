@@ -192,7 +192,7 @@ if __name__ == "__main__":
         n_particles=50,
         constraint_func=nonlinear_constraints,
     )
-    best_pos, best_cost, nfe = pso_nonlinear.optimize(verbose=True)
+    best_pos, best_cost, nfe = pso_nonlinear.optimize(verbose=False)
     print(f"Best Position : x={best_pos[0]:.6f}, y={best_pos[1]:.6f}")
     print(f"Best Cost  : {best_cost:.6f}")
     print(f"Number of Function Evaluations: {nfe}")
